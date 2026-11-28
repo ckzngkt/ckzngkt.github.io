@@ -1,0 +1,50 @@
+/* あたりくじ屋 サイト共通。アプリと同じ色（App/Pixel/PixelPalette.swift）とフォント（DotGothic16, SIL OFL） */
+@font-face {
+  font-family: "DotGothic16";
+  src: url("DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  --paper: #F2E8CF;
+  --paper-dark: #E3D4B3;
+  --ink: #3B291F;
+  --red: #C7423B;
+  --teal: #2E807A;
+  --gold: #F6D365;
+  --night: #1F2140;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+  line-height: 1.8;
+}
+.awning {
+  height: 28px;
+  background: repeating-linear-gradient(90deg, var(--red) 0 48px, var(--paper) 48px 96px);
+}
+header {
+  background: var(--night);
+  color: var(--paper);
+  padding: 24px 16px 28px;
+  text-align: center;
+}
+header img { width: 96px; height: 96px; image-rendering: pixelated; border-radius: 22px; }
+header h1 { font-family: "DotGothic16", sans-serif; font-weight: normal; font-size: 32px; margin: 8px 0 0; letter-spacing: 0.05em; }
+header p { margin: 4px 0 0; color: var(--gold); font-family: "DotGothic16", sans-serif; }
+nav { text-align: center; padding: 12px 16px; background: var(--paper-dark); }
+nav a { color: var(--ink); margin: 0 10px; font-family: "DotGothic16", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+h2 { font-family: "DotGothic16", sans-serif; font-weight: normal; font-size: 22px; border-bottom: 3px solid var(--ink); padding-bottom: 4px; margin-top: 36px; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+.panel { background: #FBF5E6; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); padding: 12px 16px; margin: 16px 0; }
+.note { background: #FFF1B0; border: 3px solid var(--ink); padding: 10px 14px; margin: 16px 0; }
+a { color: var(--teal); }
+ul { padding-left: 1.4em; }
+.lang { font-size: 14px; text-align: right; }
+.revised { font-size: 14px; opacity: 0.8; }
+footer { text-align: center; font-size: 13px; padding: 24px 16px; background: var(--night); color: var(--paper); }
+footer a { color: var(--gold); }
