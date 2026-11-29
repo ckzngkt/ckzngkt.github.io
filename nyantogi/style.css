@@ -1,0 +1,58 @@
+/* ニャンとぎ サイト共通。アプリと同じ色（NyanTogi/Views/Components.swift の Retro）とフォント（DotGothic16, SIL OFL） */
+@font-face {
+  font-family: "DotGothic16";
+  src: url("DotGothic16-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+:root {
+  --paper: #FFF2D6;
+  --paper-dark: #EDD6AD;
+  --ink: #291F24;
+  --brown: #734526;
+  --brown-soft: #80593B;
+  --orange: #FA8C33;
+  --orange-text: #C75708;
+  --gold: #FFC72E;
+  --green-text: #268033;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+  line-height: 1.8;
+}
+/* 爪とぎ柱のしましま */
+.post {
+  height: 24px;
+  background: repeating-linear-gradient(90deg, var(--brown) 0 40px, var(--paper-dark) 40px 80px);
+  border-bottom: 3px solid var(--ink);
+}
+header {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 24px 16px 28px;
+  text-align: center;
+}
+header img { width: 96px; height: 96px; image-rendering: pixelated; border-radius: 22px; }
+header h1 { font-family: "DotGothic16", sans-serif; font-weight: normal; font-size: 32px; margin: 8px 0 0; letter-spacing: 0.05em; }
+header p { margin: 4px 0 0; color: var(--gold); font-family: "DotGothic16", sans-serif; }
+nav { text-align: center; padding: 12px 16px; background: var(--paper-dark); }
+nav a { color: var(--ink); margin: 0 10px; font-family: "DotGothic16", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+h2 { font-family: "DotGothic16", sans-serif; font-weight: normal; font-size: 22px; color: var(--brown); border-bottom: 3px solid var(--ink); padding-bottom: 4px; margin-top: 36px; }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+.panel { background: #FFFAEE; border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); padding: 12px 16px; margin: 16px 0; }
+.note { background: #FFE9A8; border: 3px solid var(--ink); padding: 10px 14px; margin: 16px 0; }
+a { color: var(--orange-text); }
+ul { padding-left: 1.4em; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+th, td { border: 2px solid var(--ink); padding: 4px 8px; text-align: left; }
+th { background: var(--paper-dark); }
+.table-wrap { overflow-x: auto; }
+.lang { font-size: 14px; text-align: right; }
+.revised { font-size: 14px; opacity: 0.8; }
+footer { text-align: center; font-size: 13px; padding: 24px 16px; background: var(--ink); color: var(--paper); }
+footer a { color: var(--gold); }
